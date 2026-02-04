@@ -1,0 +1,2 @@
+# Explainable Preoperative Prediction of Axillary Lymph Node Metastasis Using Biopsy Whole Slide Images and Clinical Features
+Code for an interpretable ensemble model predicting axillary lymph node metastasis from breast cancer core-needle biopsy whole-slide images and clinical data.
