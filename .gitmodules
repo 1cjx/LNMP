@@ -1,0 +1,6 @@
+[submodule "MuTILs"]
+	path = MuTILs
+	url = https://github.com/PathologyDataScience/MuTILs_Panoptic.git
+[submodule "HIPS"]
+	path = HIPS
+	url = https://github.com/PathologyDataScience/HiPS.git
